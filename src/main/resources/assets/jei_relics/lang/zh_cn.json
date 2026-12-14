@@ -1,0 +1,12 @@
+{
+  "jei.jei_relics.category.abilities": "遗物能力与经验",
+  "emi.category.jei_relics.abilities": "遗物能力与经验",
+  "jei.jei_relics.header.summary": "满级 Lv.%1$s · %2$s 项能力",
+  "jei.jei_relics.header.exp_cost": "初始经验：%1$s（每级 +%2$s）",
+  "jei.jei_relics.tooltip.max_level": "最高等级：%1$s",
+  "jei.jei_relics.badge.active": "主动",
+  "jei.jei_relics.badge.req_level": "需 Lv.%1$s",
+  "jei.jei_relics.badge.req_points": "消耗 %1$s 点",
+  "jei.jei_relics.badge.max_level": "上限 %1$s 级",
+  "jei.jei_relics.ability.experience_header": "遗物说明与经验："
+}

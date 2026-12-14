@@ -1,0 +1,12 @@
+{
+  "jei.jei_relics.category.abilities": "Relic Abilities & XP",
+  "emi.category.jei_relics.abilities": "Relic Abilities & XP",
+  "jei.jei_relics.header.summary": "Max Lv.%1$s · %2$s Abilities",
+  "jei.jei_relics.header.exp_cost": "Base XP: %1$s (+%2$s/Lv)",
+  "jei.jei_relics.tooltip.max_level": "Max Level: %1$s",
+  "jei.jei_relics.badge.active": "Active",
+  "jei.jei_relics.badge.req_level": "Req Lv.%1$s",
+  "jei.jei_relics.badge.req_points": "Cost %1$s Pts",
+  "jei.jei_relics.badge.max_level": "Max Lv.%1$s",
+  "jei.jei_relics.ability.experience_header": "Relic Notes & XP:"
+}

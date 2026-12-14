@@ -1,0 +1,15 @@
+.gradle/
+build/
+run/
+run-data/
+logs/
+out/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+repo/
+mctest/
